@@ -1,0 +1,1 @@
+This app does not access the camera or any other personal information on the device.  It sends no data to any service.
